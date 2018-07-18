@@ -29,7 +29,7 @@ To install composer, follow the guide on composers website [here to download](ht
 Navigate to the root of the web server and clone the ESIKnife repository. In my case, this is `/var/www`.
 ```
 cd /var/www
-git clone https://devoverlord@bitbucket.org/devoverlord/esiknife.git
+git clone https://github.com/ddavaham/esiknife.git
 ```
 Move into the directory and install the composer dependencies
 ```
