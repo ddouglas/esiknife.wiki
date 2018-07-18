@@ -1,5 +1,3 @@
-# Welcome
-
 This is the ESIKnife Wiki. Basic information on how to interact with this repo is here. This wiki will be referenced to regarding recurring issues that show up. 
 
 ## Self-Hosting This Application
