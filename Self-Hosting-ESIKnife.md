@@ -1,4 +1,3 @@
-# Self Hosting ESIKnife
 ESIKnife is built on top of [Laravel](https://laravel.com) and with this fact in mind, it should be fairly easy to get up and running. There are however a few additional requirements. There is no compromising these requirements. They are the bare minimum. If you have any trouble with the install, you can join the ESISpace discord and I'll attempt to assist you with setting the application up, but I cannot guarantee anything.
 
 Follow the steps in order with the examples and you should be able to easily get the application up and running.
