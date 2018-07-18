@@ -2,7 +2,7 @@ This is the ESIKnife Wiki. Basic information on how to interact with this repo i
 
 ## Self-Hosting This Application
 
-A Straight-Forward Guide for setting up a self hosted version of this application can be found [here](https://bitbucket.org/devoverlord/esiknife/wiki/Self-Hosting%20ESIKnife)
+A Straight-Forward Guide for setting up a self hosted version of this application can be found [here](https://github.com/ddavaham/esiknife/wiki/Self-Hosting-ESIKnife)
 
 ## Discord
 
