@@ -73,7 +73,11 @@ After clicking on **Create Application** at the bottom of this page, you will be
 ```
 EVESSO_CLIENT_ID=
 EVESSO_CLIENT_SECRET=
+```
+6. Generate an Application Encryption Key
 
+```
+php artisan key:generate
 ```
 
 ### Setup Supervisor to monitor the job queue
